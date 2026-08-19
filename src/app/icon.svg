@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#081927"/>
+  <path d="M11 12H53V52H11z" fill="none" stroke="#dac693" stroke-width="1.5"/>
+  <text x="32" y="39" text-anchor="middle" fill="#f8f7f3" font-family="Georgia, serif" font-size="25" font-weight="700">H</text>
+</svg>
